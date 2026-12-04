@@ -17,4 +17,4 @@ The essays say this themselves, and it belongs up front: the underlying observat
 
 ## License
 
-© Sammuel Pendry, released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+© S. Pendry, released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
